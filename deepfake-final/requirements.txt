@@ -1,0 +1,68 @@
+# Core Web Framework
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Cors==4.0.0
+Jinja2==3.1.2
+Werkzeug==3.0.1
+
+# Database
+psycopg2-binary==2.9.9
+SQLAlchemy==2.0.23
+
+# Async Task Queue
+celery==5.3.4
+redis==5.0.1
+
+# Deep Learning - PyTorch
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+
+# ONNX Runtime (for RetinaFace)
+onnxruntime-gpu==1.16.0
+onnx==1.15.0
+
+# Face Detection & Recognition (RetinaFace - Option A)
+insightface==0.7.3
+
+# Computer Vision
+opencv-python==4.8.1.78
+Pillow==10.1.0
+scikit-image==0.22.0
+
+# Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+pydub==0.25.1
+scipy==1.11.4
+
+# Hugging Face (for models)
+transformers==4.35.0
+huggingface_hub==0.19.4
+accelerate==0.25.0
+safetensors==0.4.1
+
+# Scientific Computing
+numpy==1.24.3
+pandas==2.1.4
+scikit-learn==1.3.2
+
+# Video Processing
+ffmpeg-python==0.2.0
+moviepy==1.0.3
+
+# Visualization
+matplotlib==3.8.2
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+requests==2.31.0
+click==8.1.7
+python-magic-bin==0.4.14
+
+# Monitoring
+flower==2.0.1
+
+# Testing
+pytest==7.4.3
